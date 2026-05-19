@@ -1,0 +1,46 @@
+/* --- Keep your default React resets --- */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  
+  /* --- Added: Global Page Styling --- */
+  background: #f4f7f6; /* Light gray background so white cards pop */
+  color: #333;
+  padding: 20px;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* --- Added: Main Application Layout --- */
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.pokedex-title {
+  color: #ef5350; /* Pokeball Red */
+  font-size: 2.5rem;
+  margin-bottom: 5px;
+  text-shadow: 2px 2px 0px #3b4cca; /* Pokédex Blue shadow effect */
+}
+
+/* --- Added: The Card Grid --- */
+/* This automatically adjusts the layout based on screen size */
+.pokedex-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 25px;
+  width: 100%;
+  margin-top: 30px;
+  justify-items: center;
+}

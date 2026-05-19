@@ -1,0 +1,56 @@
+/* --- Global Base Styles --- */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f4f7f6; /* Soft light gray/blue background */
+  margin: 0;
+  padding: 20px;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* --- Clean Typography --- */
+h1 {
+  color: #ef5350; /* Pokeball Red */
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 0px #3b4cca; /* Subtle blue shadow for Pokemon vibes */
+}
+
+/* --- Global Layout Wrapper --- */
+/* Wrap your mapped PokemonCards in a div with this className */
+.pokedex-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 25px;
+  width: 100%;
+  max-width: 1200px;
+  margin-top: 30px;
+  justify-items: center;
+  padding: 20px 0;
+}
+
+/* --- Fallback Component Defaults --- */
+/* These act as nice defaults if a component doesn't have its own styles */
+input {
+  padding: 12px;
+  margin: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  padding: 12px 20px;
+  cursor: pointer;
+  background-color: #3b4cca;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #2a3a96;
+}
